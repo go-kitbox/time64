@@ -215,7 +215,7 @@ func (t *Time) UnmarshalJSON(data []byte) error {
 }
 
 // Scan 数据库类型变成go类型方法
-func (t *Time) Scan(src interface{}) error {
+func (t *Time) Scan(src any) error {
 	finished := false
 	v := reflect.ValueOf(src)
 
